@@ -1,0 +1,24 @@
+{
+  "name": "taqueria-agente",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "html-validate index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luisalfonsoinzunzaaguilar/taqueria-agente.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/luisalfonsoinzunzaaguilar/taqueria-agente/issues"
+  },
+  "homepage": "https://github.com/luisalfonsoinzunzaaguilar/taqueria-agente#readme",
+  "devDependencies": {
+    "html-validate": "^11.27.0"
+  }
+}
